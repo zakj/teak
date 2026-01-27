@@ -1,0 +1,128 @@
+[teak]
+oklch = "oklch(60% 0.026 70)"
+text = "black"
+
+[teak-dark]
+oklch = "oklch(40% 0.029 70)"
+text = "white"
+# similar to old shroom-dim: #514539 / oklch(39.5% 0.022 56)
+
+[teak-light]
+oklch = "oklch(80% 0.021 70)"
+text = "black"
+
+[mist]
+oklch = "oklch(65% 0.023 250)"
+text = "black"
+
+[mist-dark]
+oklch = "oklch(45% 0.013 250)"
+text = "white"
+
+[mist-light]
+oklch = "oklch(85% 0.018 250)"
+text = "black"
+
+[coal]
+oklch = "oklch(21.6% 0.006 56)"
+text = "white"
+
+[soil]
+oklch = "oklch(28.7% 0.003 49)"
+text = "white"
+
+[lichen]
+hex = "#5fff87"
+text = "black"
+
+[grey-0]
+oklch = "oklch(13.4% 0 0)"
+text = "white"
+
+[grey-3]
+oklch = "oklch(35.6% 0 0)"
+text = "white"
+
+[grey-6]
+oklch = "oklch(53.1% 0 0)"
+text = "white"
+
+[grey-8]
+oklch = "oklch(63.7% 0 0)"
+text = "black"
+
+[grey-a]
+oklch = "oklch(74.4% 0 0)"
+text = "black"
+
+[grey-b]
+oklch = "oklch(80.2% 0 0)"
+text = "black"
+
+[grey-e]
+oklch = "oklch(91.9% 0 0)"
+text = "black"
+
+[ansi-black]
+hex = "#000000"
+text = "white"
+
+[ansi-red]
+hex = "#bb7755"
+text = "black"
+
+[ansi-green]
+hex = "#55bb77"
+text = "black"
+
+[ansi-yellow]
+hex = "#aaaa77"
+text = "black"
+
+[ansi-blue]
+hex = "#5577bb"
+text = "white"
+
+[ansi-purple]
+hex = "#aa77aa"
+text = "black"
+
+[ansi-cyan]
+hex = "#77aaaa"
+text = "black"
+
+[ansi-white]
+hex = "#cccccc"
+text = "black"
+
+[ansi-bblack]
+hex = "#505458"
+text = "white"
+
+[ansi-bred]
+hex = "#dd9977"
+text = "black"
+
+[ansi-bgreen]
+hex = "#77dd99"
+text = "black"
+
+[ansi-byellow]
+hex = "#cccc99"
+text = "black"
+
+[ansi-bblue]
+hex = "#7799dd"
+text = "black"
+
+[ansi-bpurple]
+hex = "#cc99cc"
+text = "black"
+
+[ansi-bcyan]
+hex = "#99cccc"
+text = "black"
+
+[ansi-bwhite]
+hex = "#e0e4e8"
+text = "black"
