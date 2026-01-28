@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>name</key>
+	<string>Teak</string>
+	<key>settings</key>
+	<array>
+		<dict>
+			<key>settings</key>
+			<dict>
+				<key>background</key>
+				<string>{{coal}}</string>
+				<key>foreground</key>
+				<string>{{grey-a}}</string>
+				<key>caret</key>
+				<string>{{grey-a}}</string>
+				<key>lineHighlight</key>
+				<string>{{coal}}</string>
+				<key>selection</key>
+				<string>{{mist-dark}}</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Comment</string>
+			<key>scope</key>
+			<string>comment</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>{{mist}}</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Punctuation</string>
+			<key>scope</key>
+			<string>punctuation - punctuation.definition.string - punctuation.definition.comment</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>{{grey-6}}</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Type Annotation</string>
+			<key>scope</key>
+			<string>meta.type.annotation, storage.type.annotation, support.type.python</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>{{grey-6}}</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>String</string>
+			<key>scope</key>
+			<string>string</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>{{teak}}</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Constant</string>
+			<key>scope</key>
+			<string>constant</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>{{teak}}</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Definition</string>
+			<key>scope</key>
+			<string>entity.name.function, entity.name.type, entity.name.class, variable.other.definition</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>{{grey-b}}</string>
+				<key>fontStyle</key>
+				<string>bold</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Keyword</string>
+			<key>scope</key>
+			<string>keyword, storage</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>{{grey-b}}</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Default</string>
+			<key>scope</key>
+			<string>support.function, support.type, support.class, variable</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>{{grey-a}}</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,113 @@
+# Teak theme for Helix
+# Generated from palette.toml - do not edit directly
+
+# Main window
+"ui.background" = { bg = "coal" }
+"ui.text" = "grey-a"
+"ui.window" = "grey-0"
+"ui.cursor" = { modifiers = ["reversed"] }
+"ui.cursor.match" = { fg = "grey-b", modifiers = ["bold"] }
+"ui.cursor.primary" = { fg = "grey-0", bg = "lichen" }
+"ui.selection" = { bg = "soil" }
+"ui.selection.primary" = { bg = "soil" }
+
+# Gutter
+"ui.debug.breakpoint" = "teak"
+"ui.linenr" = "grey-3"
+"ui.linenr.selected" = "grey-b"
+
+# Status and buffer lines
+"ui.statusline" = { fg = "grey-e", bg = "grey-3" }
+"ui.statusline.inactive" = { fg = "grey-6", bg = "grey-0" }
+"ui.statusline.insert" = { bg = "grey-6" }
+"ui.statusline.select" = { bg = "soil" }
+"ui.statusline.separator" = "grey-6"
+
+"ui.bufferline" = "grey-6"
+"ui.bufferline.active" = { fg = "grey-e", bg = "coal" }
+"ui.bufferline.background" = { bg = "grey-0" }
+
+# Popups/pickers
+"ui.popup" = { fg = "teak", bg = "grey-0" }
+"ui.picker.header" = "teak"
+"ui.picker.header.column.active" = "grey-e"
+"ui.background.separator" = "teak"
+"ui.text.focus" = { bg = "soil" }
+"ui.text.inactive" = { modifiers = ["dim"] }
+"ui.text.directory" = "grey-8"
+"ui.help" = "teak"
+"ui.menu" = { fg = "grey-a", bg = "grey-0" }
+"ui.menu.selected" = { fg = "grey-e", bg = "teak-dark" }
+"ui.menu.scroll" = { fg = "teak", bg = "teak-dark" }
+"special" = { fg = "ansi-red", modifiers = ["bold"] }
+
+# Virtual text
+"ui.virtual.ruler" = { bg = "soil" }
+"ui.virtual.whitespace" = "teak-dark"
+"ui.virtual.indent-guide" = "teak-dark"
+"ui.virtual.wrap" = "teak-dark"
+"ui.virtual.jump-label" = { modifiers = ["bold"] }
+
+# Syntax highlighting
+"comment" = { fg = "mist", modifiers = ["italic"] }
+"punctuation" = { fg = "grey-6" }
+
+"string" = { fg = "teak" }
+"constant" = { fg = "teak" }
+"constant.numeric" = { fg = "teak" }
+"constant.character.escape" = { fg = "teak" }
+
+"variable" = { fg = "grey-a" }
+"variable.parameter" = { fg = "grey-a" }
+"variable.other.member" = { fg = "grey-a" }
+
+"keyword" = { fg = "grey-b" }
+"keyword.control" = { fg = "grey-b" }
+"keyword.operator" = { fg = "grey-a" }
+
+"operator" = { fg = "grey-a" }
+
+"function" = { fg = "grey-b", modifiers = ["bold"] }
+"function.method" = { fg = "grey-a" }
+"constructor" = { fg = "grey-b", modifiers = ["bold"] }
+
+"type" = { fg = "grey-6" }
+
+"attribute" = { fg = "grey-a" }
+"label" = { fg = "teak-light" }
+
+# Special tokens
+"hint" = "ansi-blue"      # also HINT MARK etc
+"info" = "ansi-bblue"     # also TODO INFO NOTE etc
+"warning" = "ansi-yellow" # also HACK WARN WARNING TEST etc
+"error" = "ansi-red"      # also XXX FIXME FIX etc
+
+# Diagnostics
+"diagnostic" = { underline = { color = "ansi-purple", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "ansi-blue", style = "curl" } }
+"diagnostic.info" = { underline = { color = "ansi-bblue", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "ansi-yellow", style = "curl" } }
+"diagnostic.error" = { underline = { color = "ansi-red", style = "curl" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+[palette]
+coal = "{{coal}}"
+soil = "{{soil}}"
+lichen = "{{lichen}}"
+grey-0 = "{{grey-0}}"
+grey-3 = "{{grey-3}}"
+grey-6 = "{{grey-6}}"
+grey-8 = "{{grey-8}}"
+grey-a = "{{grey-a}}"
+grey-b = "{{grey-b}}"
+grey-e = "{{grey-e}}"
+teak = "{{teak}}"
+teak-dark = "{{teak-dark}}"
+teak-light = "{{teak-light}}"
+mist = "{{mist}}"
+ansi-blue = "{{ansi-blue}}"
+ansi-bblue = "{{ansi-bblue}}"
+ansi-yellow = "{{ansi-yellow}}"
+ansi-red = "{{ansi-red}}"
+ansi-purple = "{{ansi-purple}}"

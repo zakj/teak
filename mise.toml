@@ -1,2 +1,43 @@
 [tools]
 python = "3.14"
+uv = "latest"
+watchexec = "latest"
+
+[tasks.build]
+description = "Build theme files from palette"
+sources = ["palette.toml", "templates/**/*", "scripts/build.py"]
+outputs = ["dist/**/*"]
+run = "uv run teak build"
+
+[tasks.palette]
+run = "uv run teak palette-svg"
+description = "Generate palette SVG"
+
+[tasks.install]
+depends = ["install-bat", "install-helix", "install-zed"]
+
+[tasks.install-bat]
+description = "Install bat theme"
+depends = ["build"]
+tools.bat = "latest"
+run = '''
+  mkdir -p "$(bat --config-dir)/themes"
+  cp dist/bat/* "$(bat --config-dir)/themes/"
+  bat cache --build
+'''
+
+[tasks.install-helix]
+description = "Install helix theme"
+depends = ["build"]
+run = '''
+  mkdir -p ~/.config/helix/themes
+  cp dist/helix/* ~/.config/helix/themes/
+'''
+
+[tasks.install-zed]
+description = "Install zed theme"
+depends = ["build"]
+run = '''
+  mkdir -p ~/.config/zed/themes
+  cp dist/zed/* ~/.config/zed/themes/
+'''

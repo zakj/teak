@@ -1,0 +1,35 @@
+version = 1
+revision = 3
+requires-python = ">=3.14"
+
+[[package]]
+name = "coloraide"
+version = "7.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/92/4f/16f9b0065e3af4cfa9e753b3d0714f61fcee86bf7ee54b11e7c9e59e5b90/coloraide-7.0.tar.gz", hash = "sha256:c58c72e1f7ef03b4eadcac0964eb516d5c7c9d2d312224a0ae9b2bf44b32b148", size = 19080152, upload-time = "2026-01-17T21:48:18.052Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ec/a0/d4b968b89d0c308b9cec2d8eeffdc6886b1bcd1158b7ca9ea1e540d293c1/coloraide-7.0-py3-none-any.whl", hash = "sha256:3676fa361c8ff32bf1ce227f48b011ddf070ab06eae54b58618ef95657cf090e", size = 277396, upload-time = "2026-01-17T21:48:15.534Z" },
+]
+
+[[package]]
+name = "drawsvg"
+version = "2.4.1"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/bf/07/a2c3db84e6af6fa761de905b39109fe24eff2c8d52653c1bff968b6b965d/drawsvg-2.4.1-py3-none-any.whl", hash = "sha256:241ff024968e03542bc8685b41a285427303c17f81eae1933229d26bb65b7fda", size = 44067, upload-time = "2026-01-04T00:06:09.817Z" },
+]
+
+[[package]]
+name = "teak"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "coloraide" },
+    { name = "drawsvg" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "coloraide", specifier = ">=3.0.0" },
+    { name = "drawsvg", specifier = ">=2.0.0" },
+]
